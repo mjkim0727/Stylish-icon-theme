@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="folder-projects-symbolic.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     showguides="false"
+     inkscape:zoom="53.1875"
+     inkscape:cx="7.9905993"
+     inkscape:cy="8"
+     inkscape:window-width="1878"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+        .ColorScheme-Text { color:#363636; }
+        .ColorScheme-NeutralText { color:#f67400; }
+        .ColorScheme-PositiveText { color:#37c837; }
+        .ColorScheme-NegativeText { color:#f44336; }
+     </style>
+  </defs>
+  <path
+     id="rect1"
+     style="fill:currentColor;opacity:1;fill-opacity:1"
+     d="M 11.837891,1 C 11.582272,1 11.326727,1.0971 11.130859,1.292969 L 10.423828,2 12.546875,4.123047 13.253906,3.416016 C 13.645642,3.02428 13.645644,2.391738 13.253906,2 L 12.546875,1.292969 C 12.351007,1.097101 12.093509,1 11.837891,1 Z M 9.716797,2.708984 1.353516,11.072266 1,13.546875 3.474609,13.193359 11.837891,4.830078 Z m 0,1.414063 0.707031,0.707031 -6.949219,6.949219 -0.707031,-0.707031 z M 14.994141,6 c -0.201826,-5.98e-4 -0.40248,0.05811 -0.574219,0.177734 l -8.111328,8.484375 c -0.791078,0.560778 -0.160347,1.326274 0.189453,1.335938 h 8.5 c 0.549576,-0.0019 0.998057,-0.450429 1,-1 v -8 C 15.997461,6.625442 15.783747,6.283165 15.453125,6.111328 15.308746,6.036158 15.151102,6.000468 14.994141,6 Z M 14,9.5 V 14 H 9.5 Z"
+     class="ColorScheme-Text" />
+</svg>
