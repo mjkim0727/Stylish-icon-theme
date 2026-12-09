@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="22"
+   height="22"
+   viewBox="0 0 22 22"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="instagram.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="38.318182"
+     inkscape:cx="10.986951"
+     inkscape:cy="11"
+     inkscape:window-width="1880"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5"
+     showguides="true" />
+  <defs
+     id="defs2">
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="radialGradient6"
+       cx="-14.757336"
+       cy="15.403809"
+       fx="-14.757336"
+       fy="15.403809"
+       r="28"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.02778015,0.25166035,-0.83034524,0.09165972,13.61843,5.1164405)" />
+    <linearGradient
+       id="linearGradient5">
+      <stop
+         id="stop1"
+         stop-color="#3771c8"
+         offset="0"
+         style="stop-color:#3771c8;stop-opacity:1;" />
+      <stop
+         id="stop3"
+         offset=".128"
+         stop-color="#3771c8" />
+      <stop
+         id="stop5"
+         stop-opacity="0"
+         stop-color="#60f"
+         offset="1" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient12"
+       id="radialGradient7"
+       cx="1.7142857"
+       cy="26.513166"
+       fx="1.7142857"
+       fy="26.513166"
+       r="28"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0,-0.62499996,0.61715796,0,-8.7490548,23.5)" />
+    <linearGradient
+       id="linearGradient12">
+      <stop
+         id="stop7"
+         stop-color="#fd5"
+         offset="0"
+         style="stop-color:#ffdd57;stop-opacity:1;" />
+      <stop
+         id="stop8"
+         stop-color="#fd5"
+         offset=".1" />
+      <stop
+         id="stop10"
+         stop-color="#ff543e"
+         offset=".5" />
+      <stop
+         id="stop12"
+         stop-color="#c837ab"
+         offset="1" />
+    </linearGradient>
+  </defs>
+  <path
+     id="path1"
+     style="fill:url(#radialGradient7);stroke-width:0.714286"
+     d="M 9 1 C 2.174114 1 1 2.2048695 1 9 L 1 13 C 1 19.79513 2.174114 21 9 21 L 13 21 C 19.825886 21 21 19.79513 21 13 L 21 9 C 21 2.2048695 19.825886 1 13 1 L 9 1 z " />
+  <path
+     id="path2"
+     style="fill:url(#radialGradient6);stroke-width:0.357143"
+     d="M 9 1 C 2.174114 1 1 2.2048695 1 9 L 1 13 C 1 19.79513 2.174114 21 9 21 L 13 21 C 19.825886 21 21 19.79513 21 13 L 21 9 C 21 2.2048695 19.825886 1 13 1 L 9 1 z " />
+  <path
+     d="M 7.5,4 C 5.5696486,4 4,5.5696486 4,7.5 v 7 C 4,16.430351 5.5696486,18 7.5,18 h 7 c 1.930351,0 3.5,-1.569649 3.5,-3.5 v -7 C 18,5.5696486 16.430351,4 14.5,4 Z m 0,1 h 7 C 15.893649,5 17,6.1063514 17,7.5 v 7 c 0,1.393649 -1.106351,2.5 -2.5,2.5 h -7 C 6.1063514,17 5,15.893649 5,14.5 v -7 C 5,6.1063514 6.1063514,5 7.5,5 Z M 15,6 c -0.552285,0 -1,0.4477153 -1,1 0,0.5522847 0.447715,1 1,1 0.552285,0 1,-0.4477153 1,-1 0,-0.5522847 -0.447715,-1 -1,-1 z m -4,1 c -2.2032167,0 -4,1.7967833 -4,4 0,2.203217 1.7967833,4 4,4 2.203217,0 4,-1.796783 4,-4 0,-2.2032167 -1.796783,-4 -4,-4 z m 0,1 c 1.662777,0 3,1.337223 3,3 0,1.662777 -1.337223,3 -3,3 C 9.337223,14 8,12.662777 8,11 8,9.337223 9.337223,8 11,8 Z"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#ffffff;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     id="path3" />
+</svg>
