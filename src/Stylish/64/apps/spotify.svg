@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="64"
+   height="64"
+   viewBox="0 0 64 64"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="spotify.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="13.171875"
+     inkscape:cx="31.96204"
+     inkscape:cy="32"
+     inkscape:window-width="1880"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2" />
+  <path
+     d="M 26,5 C 7.7976194,5 4,8.879634 4,27 V 39 C 4,57.120366 7.7976194,61 26,61 H 38 C 56.20238,61 60,57.120366 60,39 V 27 C 60,8.879634 56.20238,5 38,5"
+     style="opacity:0.2;fill:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     id="path563" />
+  <path
+     id="path530"
+     style="fill:#2f2f2f;fill-opacity:1;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     d="M 26,4 C 7.7976374,4 4,7.879652 4,26 V 38 C 4,56.120348 7.7976374,60 26,60 H 38 C 56.202364,60 60,56.120348 60,38 V 26 C 60,7.879652 56.202364,4 38,4 Z" />
+  <circle
+     style="fill:#1db954;fill-opacity:1;stroke-width:3.99999;stroke-linecap:square"
+     id="path703"
+     cx="32"
+     cy="32"
+     r="20" />
+  <path
+     id="path277"
+     style="color:#000000;fill:#191414;fill-opacity:1;stroke-width:1;stroke-linecap:round;-inkscape-stroke:none"
+     d="m 30.316858,21.95019 c -4.16548,-0.014 -8.16852,0.74052 -11.21094,2.26172 a 2,2 0 0 0 -0.89452,2.6836 2,2 0 0 0 2.6836,0.89452 c 2.52294,-1.26148 6.79102,-2.02658 10.99608,-1.79296 4.20508,0.2336 8.3319,1.45886 10.82814,3.53906 a 2,2 0 0 0 2.8164,-0.25392 2,2 0 0 0 -0.25392,-2.8164 c -3.50372,-2.91978 -8.37694,-4.19454 -13.17186,-4.46094 -0.59938,-0.0332 -1.1979,-0.0526 -1.79298,-0.0546 z m -0.80858,8.04688 c -2.93844,0.0304 -5.83636,0.41146 -8.41798,1.04686 a 1.5,1.5 0 0 0 -1.09766,1.81642 1.5,1.5 0 0 0 1.81642,1.09766 c 6.21562,-1.52972 14.8883,-1.23266 19.91016,1.8242 a 1.5,1.5 0 0 0 2.06248,-0.5 1.5,1.5 0 0 0 -0.5,-2.06248 c -3.09102,-1.88158 -6.91824,-2.84762 -10.83202,-3.13282 -0.97844,-0.0712 -1.96192,-0.1 -2.9414,-0.0898 z m 1.89452,6.78514 c -3.09064,0.016 -6.07986,0.53184 -8.375,1.29688 a 1.5,1.5 0 0 0 -0.94922,1.89454 1.5,1.5 0 0 0 1.89454,0.94922 c 2.05184,-0.68396 5.06194,-1.1903 8.0039,-1.14064 2.94196,0.0496 5.80378,0.6766 7.67578,1.95704 a 1.5,1.5 0 0 0 2.08594,-0.39062 1.5,1.5 0 0 0 -0.39062,-2.08594 c -2.628,-1.79754 -6.01618,-2.42072 -9.32422,-2.47656 -0.20676,-0.004 -0.41506,-0.004 -0.6211,-0.004 z" />
+</svg>
