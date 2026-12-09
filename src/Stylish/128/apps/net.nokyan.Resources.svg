@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="net.nokyan.Resources.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="6.5859375"
+     inkscape:cx="63.924081"
+     inkscape:cy="64"
+     inkscape:window-width="1880"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1768"
+       id="linearGradient4780"
+       x1="2"
+       y1="2"
+       x2="30"
+       y2="30"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(4)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient1768">
+      <stop
+         style="stop-color:#333333;stop-opacity:1;"
+         offset="0"
+         id="stop1764" />
+      <stop
+         style="stop-color:#6a6a6a;stop-opacity:1;"
+         offset="1"
+         id="stop1766" />
+    </linearGradient>
+  </defs>
+  <path
+     d="M 52,9 C 15.595238,9 8,16.759268 8,53 v 24 c 0,36.24073 7.595238,44 44,44 h 24 c 36.40476,0 44,-7.75927 44,-44 V 53 C 120,16.759268 112.40476,9 76,9"
+     style="opacity:0.2;fill:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+     id="path563" />
+  <path
+     id="path530"
+     style="fill:url(#linearGradient4780);fill-opacity:1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"
+     d="M 52,8 C 15.595274,8 8,15.759304 8,52 v 24 c 0,36.2407 7.595274,44 44,44 h 24 c 36.40473,0 44,-7.7593 44,-44 V 52 C 120,15.759304 112.40473,8 76,8 Z" />
+  <path
+     id="path2"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#39a0ec;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="m 64.664529,32.007464 c -1.080508,-0.0178 -2.165472,0.0078 -3.25,0.07812 -6.9203,0.447282 -13.604464,2.681618 -19.39844,6.49219 -13.336498,8.77237 -20.180414,24.64711 -17.40625,40.367186 a 2.0002,2.0002 0 0 0 2.3125,1.625 l 15.757814,-2.781248 a 2.0002,2.0002 0 0 0 1.625,-2.320312 c -0.2027,-1.146568 -0.30418,-2.304396 -0.304688,-3.468748 0,-11.069384 8.930616,-20 20,-20 11.069384,0 20,8.930616 20,20 -5.08e-4,1.164352 -0.102,2.322176 -0.30468,3.468752 a 2.0002,2.0002 0 0 0 1.625,2.320312 l 15.757805,2.781248 a 2.0002,2.0002 0 0 0 2.3125,-1.625 C 106.16525,63.224888 99.321341,47.350148 85.984841,38.577778 79.628749,34.397402 72.228065,32.132198 64.664529,32.007464 Z" />
+  <path
+     id="path2-5"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#ec4646;fill-opacity:1;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;enable-background:accumulate;stop-color:#000000"
+     d="M 92.289529,43.710588 78.148901,57.851216 c 3.616328,3.616324 5.851564,8.613744 5.851564,14.148436 -5.08e-4,1.164352 -0.102,2.322176 -0.30468,3.468752 a 2.0002,2.0002 0 0 0 1.625,2.320312 l 15.757805,2.781248 a 2.0002,2.0002 0 0 0 2.3125,-1.625 c 2.29582,-13.009548 -1.9944,-26.126192 -11.101553,-35.234376 z" />
+  <rect
+     style="fill:#d8d8d8;fill-opacity:1;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     id="rect4"
+     width="8"
+     height="44"
+     x="94.751167"
+     y="-34.937805"
+     ry="4"
+     transform="rotate(45)" />
+</svg>
