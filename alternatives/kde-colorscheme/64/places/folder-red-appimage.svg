@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="64"
+   height="64"
+   viewBox="0 0 64 64"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="folder-red-appimage.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="13.171875"
+     inkscape:cx="31.96204"
+     inkscape:cy="32"
+     inkscape:window-width="1880"
+     inkscape:window-height="1052"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Accent { color:#3daee9; }
+     </style>
+  </defs>
+  <path
+     d="M 8,9 C 5.784002,9 4,10.784002 4,13 v 40 c 0,2.216 1.784002,4 4,4 h 48 c 2.216,0 4,-1.784 4,-4 V 19 c 0,-2.215998 -1.784,-4 -4,-4 H 32 L 28,11 C 26.64145,9.679808 26.215997,9 24,9 Z"
+     style="opacity:0.3;fill:#000000;stroke-width:4"
+     id="path1016"
+     sodipodi:nodetypes="ssssssssccss" />
+  <path
+     id="rect184"
+     style="fill:#eb0a42;fill-opacity:1;stroke-width:4"
+     d="M 8,8 C 5.784002,8 4,9.7840015 4,12 v 40 c 0,2.216 1.784002,4 4,4 h 48 c 2.216,0 4,-1.784 4,-4 V 18 c 0,-2.215998 -1.784,-4 -4,-4 H 32 L 28,10 C 26.622617,8.741329 26.215997,8 24,8 Z"
+     sodipodi:nodetypes="sccsssssccss" />
+  <path
+     id="path1511"
+     style="opacity:0.4;fill:#000000;fill-opacity:1;stroke-width:2"
+     d="M 8 8 C 5.784006 8 4 9.784006 4 12 L 4 24 C 4 21.790865 5.790866 20 8 20 L 24 20 C 26.215995 20 26.66639 19.22795 28 18 L 32 14 L 28 10 C 26.622622 8.741332 26.215995 8 24 8 L 8 8 z " />
+  <path
+     id="path3081"
+     style="opacity:0.2;fill:#ffffff;stroke-width:4"
+     d="m 32,14 -4,4 c -1.33361,1.22795 -1.784005,2 -4,2 H 8 c -2.2091345,0 -4,1.790865 -4,4 v 1 c 0,-2.209135 1.7908655,-4 4,-4 h 16 c 2.215995,0 2.66639,-0.77205 4,-2 l 4,-4 h 24 c 2.21599,0 4,1.784008 4,4 v -1 c 0,-2.215992 -1.78401,-4 -4,-4 z" />
+  <path
+     id="path1"
+     style="opacity:0.6;fill:#ffffff;fill-opacity:1;stroke-width:0.8;stroke-linecap:round;stroke-linejoin:round"
+     d="m 30,26 v 3 h -3 l 5,5 5,-5 h -3 v -3 z m 1,11 v 2.126953 c -0.362055,0.09367 -0.709185,0.23765 -1.03125,0.427734 L 28.464845,38.05078 27.05078,39.464845 28.554687,40.96875 C 28.364602,41.290815 28.220622,41.637945 28.126953,42 H 26 v 2 h 2.126953 c 0.09367,0.362055 0.237649,0.709185 0.427734,1.03125 l -1.503907,1.503905 1.414065,1.414065 1.503905,-1.503907 C 30.290815,46.635398 30.637945,46.779378 31,46.873048 V 49 h 2 v -2.126953 c 0.362055,-0.09367 0.709185,-0.23765 1.03125,-0.427735 L 35.535155,47.94922 36.94922,46.535155 35.445313,45.03125 C 35.635398,44.709185 35.779378,44.362055 35.873048,44 H 38 v -2 h -2.126953 c -0.09367,-0.362055 -0.23765,-0.709185 -0.427735,-1.03125 L 36.94922,39.464845 35.535155,38.05078 34.03125,39.554687 C 33.709185,39.364602 33.362055,39.220622 33,39.126953 V 37 Z m 1,3 c 1.656855,0 3,1.343145 3,3 0,1.656855 -1.343145,3 -3,3 -1.656855,0 -3,-1.343145 -3,-3 0,-1.656855 1.343145,-3 3,-3 z" />
+</svg>
