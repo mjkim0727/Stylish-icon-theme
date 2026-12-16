@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="22"
+   height="22"
+   viewBox="0 0 22 22"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="disk-utility.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="36.409091"
+     inkscape:cx="11"
+     inkscape:cy="11"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5"
+     showguides="true" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Text { color:#232629; }
+         .ColorScheme-Highlight { color:#3daee9; }
+     </style>
+  </defs>
+  <path
+     id="path530"
+     style="fill:currentColor;fill-opacity:1;stroke-width:0.750005;stroke-linecap:round;stroke-linejoin:round"
+     class="ColorScheme-Highlight"
+     d="M 9,1 C 2.174114,1 1,2.2048695 1,9 v 4 c 0,6.79513 1.174114,8 8,8 h 4 c 6.825886,0 8,-1.20487 8,-8 V 9 C 21,2.2048695 19.825886,1 13,1 Z"
+     sodipodi:nodetypes="sssssssss" />
+  <path
+     id="path346"
+     style="opacity:0.3;fill:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     d="M 11 4 C 7.1340107 4.0000001 4.0000001 7.1340107 4 11 C 4.0000001 14.865989 7.1340107 18 11 18 C 12.204185 18 13.336611 17.695695 14.326172 17.160156 L 10.9375 14.5 L 15.525391 16.341797 C 17.039585 15.05778 18 13.140826 18 11 C 18 7.1340107 14.865989 4.0000001 11 4 z M 11 8 C 12.656852 8.0000001 14 9.343148 14 11 C 14 12.656852 12.656852 14 11 14 C 9.3431475 14 8.0000001 12.656852 8 11 C 8.0000001 9.343148 9.3431475 8.0000001 11 8 z "
+     class="ColorScheme-Text" />
+  <path
+     id="path400"
+     style="fill:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers;opacity:0.6"
+     d="m 16.499833,18.866028 c 0.478295,0.276141 1.089882,0.112266 1.366024,-0.366026 0.276145,-0.478293 0.11227,-1.089883 -0.366024,-1.366026 L 10.937656,14.5 Z"
+     class="ColorScheme-Text" />
+</svg>
