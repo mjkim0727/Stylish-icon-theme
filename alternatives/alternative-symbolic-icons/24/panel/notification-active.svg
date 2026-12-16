@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="notification-active.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     showguides="false"
+     inkscape:zoom="33.375"
+     inkscape:cx="12"
+     inkscape:cy="12"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+        .ColorScheme-Text { color:#f2f2f2; }  .ColorScheme-Highlight { color:#3daee9; }
+     </style>
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect1577"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+  </defs>
+  <path
+     id="path1"
+     style="fill:currentColor;stroke-width:3;stroke-linecap:round"
+     class="ColorScheme-Text"
+     d="M 12,5 C 11.408573,5.000584 10.946716,5.5111468 11.005859,6.0996094 8.6725766,6.5681335 6.9954112,8.6201465 7,11 v 4.5 l -2,2 V 18 h 14 v -0.5 l -2,-2 V 11 C 17.004981,8.6200071 15.327638,6.5677771 12.994141,6.0996094 13.053284,5.5111468 12.591427,5.000584 12,5 Z m -1.730469,14 c 0.356899,0.618168 1.016671,0.999268 1.730469,1 0.713441,-0.0011 1.371795,-0.382141 1.728516,-1 z" />
+  <circle
+     style="fill:currentColor"
+     id="path2"
+     cx="16"
+     cy="8"
+     r="3"
+     class="ColorScheme-Highlight question" />
+</svg>

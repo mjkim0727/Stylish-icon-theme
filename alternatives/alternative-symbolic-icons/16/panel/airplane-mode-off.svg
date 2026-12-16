@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="airplane-mode-off.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     showguides="false"
+     inkscape:zoom="50.0625"
+     inkscape:cx="8"
+     inkscape:cy="8"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Text { color:#f2f2f2; }
+     </style>
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect1577"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+  </defs>
+  <path
+     id="path1"
+     style="fill:currentColor;opacity:0.2"
+     class="ColorScheme-Text"
+     d="M 7.3359375 0 L 7.21875 0.001953125 C 7.180873 0.002409825 7.1430508 0.005025625 7.1054688 0.009765625 C 6.4805088 0.087929625 6.0195563 0.68167062 6.0976562 1.3066406 C 6.0976403 1.3099006 6.0976403 1.3131462 6.0976562 1.3164062 L 6.7714844 6.2851562 L 4.140625 6.3632812 L 3.1816406 4.6855469 C 2.9400306 4.2627469 2.48694 4 2 4 C 1.4477381 4.0000552 1.0000552 4.4477381 1 5 L 1 6.5 L 1 6.5664062 C 0.41978 6.7873263 0 7.3526 0 8 C 0 8.64764 0.41935 9.2129938 1 9.4335938 L 1 9.5 L 1 10 L 1 11 C 1.0002319 11.593888 1.5148885 12.056731 2.1054688 11.994141 L 2.1816406 11.986328 C 2.2170856 11.982328 2.2522914 11.97653 2.2871094 11.96875 C 2.6608594 11.88809 2.9882806 11.652943 3.1816406 11.314453 L 4.140625 9.6347656 L 6.7714844 9.7128906 L 6.0976562 14.705078 C 6.0914563 14.749078 6.0882006 14.793451 6.0878906 14.837891 C 6.087895 15.467951 6.61983 16 7.25 16 L 7.3457031 16 C 7.9384231 16 8.48065 15.644183 8.71875 15.101562 L 8.7207031 15.101562 L 11.210938 9.8574219 L 14.015625 9.9511719 C 14.026695 9.9513549 14.037768 9.9513549 14.048828 9.9511719 C 15.114428 9.9511719 16 9.0656 16 8 L 16 7.9980469 L 16 7.9960938 L 16 7.9941406 L 16 7.9921875 L 16 7.9902344 L 16 7.9882812 L 16 7.9863281 L 16 7.984375 L 16 7.953125 C 15.9994 7.947255 15.998747 7.9413999 15.998047 7.9355469 C 15.962587 6.8705469 15.049375 6.0152813 13.984375 6.0507812 L 11.210938 6.1425781 L 8.7207031 0.8984375 L 8.71875 0.8984375 C 8.48057 0.3557875 7.9383831 0 7.3457031 0 C 7.3424431 -1.59e-05 7.3391975 -1.59e-05 7.3359375 0 z " />
+</svg>

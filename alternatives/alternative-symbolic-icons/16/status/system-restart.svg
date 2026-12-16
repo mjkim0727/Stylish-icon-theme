@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="system-restart.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="50.0625"
+     inkscape:cx="8"
+     inkscape:cy="8"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Text { color:#363636; }
+    </style>
+  </defs>
+  <circle
+     style="opacity:0.2;fill:currentColor;fill-opacity:1;stroke:none;stroke-width:1.23077;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+     class="ColorScheme-Text"
+     id="path2873"
+     cx="8"
+     cy="8"
+     r="8" />
+  <path
+     id="path344"
+     style="fill:currentColor;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     d="M 8,3 A 5,5 0 0 0 4,5.0273438 V 4 H 3 V 6 7 H 3.1132812 4 4.1386719 6 V 6 H 4.5625 A 4,4 0 0 1 8,4 4,4 0 0 1 11.871094,7 h 1.027344 A 5,5 0 0 0 8,3 Z M 3.1132812,9 A 5,5 0 0 0 8,13 5,5 0 0 0 12,10.972656 V 12 h 1 V 10 9 H 12.886719 12 11.861328 10 v 1 h 1.4375 A 4,4 0 0 1 8,12 4,4 0 0 1 4.1386719,9 Z" 
+     class="ColorScheme-Text" />
+</svg>

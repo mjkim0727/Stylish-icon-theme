@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="22"
+   height="22"
+   viewBox="0 0 22 22"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="notification-disabled-new-symbolic.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     showguides="false"
+     inkscape:zoom="36.409091"
+     inkscape:cx="11"
+     inkscape:cy="11"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+        .ColorScheme-Text { color:#363636; }  .ColorScheme-Highlight { color:#3daee9; }  .ColorScheme-NeutralText { color:#f67400; }
+     </style>
+  </defs>
+  <path
+     id="path1"
+     style="opacity:0.2;fill:currentColor;stroke-width:3;stroke-linecap:round"
+     class="ColorScheme-Text"
+     d="M 11,4.0000004 C 10.408573,4.0005844 9.946716,4.5111472 10.005859,5.0996098 7.6725766,5.5681339 5.9954112,7.6201469 6,10 v 4.5 l -2,2 V 17 h 14 v -0.5 l -2,-2 V 10 C 16.004981,7.6200075 14.327638,5.5677775 11.994141,5.0996098 12.053284,4.5111472 11.591427,4.0005844 11,4.0000004 Z M 9.269531,18 C 9.62643,18.618168 10.286202,18.999268 11,19 c 0.713441,-0.0011 1.371795,-0.382141 1.728516,-1 z" />
+  <circle
+     style="fill:currentColor"
+     id="path2"
+     cx="15"
+     cy="7"
+     r="3"
+     class="ColorScheme-NeutralText warning" />
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="22"
+   height="22"
+   viewBox="0 0 22 22"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="system-shutdown.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="36.181818"
+     inkscape:cx="10.986181"
+     inkscape:cy="10.986181"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Text { color:#363636; }
+    </style>
+  </defs>
+  <circle
+     style="fill:currentColor;fill-opacity:1;stroke:none;stroke-width:1.53846;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;opacity:0.2"
+     class="ColorScheme-Text"
+     id="path2873"
+     cx="11"
+     cy="11"
+     r="10" />
+  <path
+     id="path2177"
+     style="fill:currentColor;stroke-width:1.08333;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     class="ColorScheme-Text"
+     d="m 10,4 v 6 h 1 V 4 Z m 2,1.1777344 V 6.2109375 C 14.365749,6.881564 15.998909,9.0410355 16,11.5 16,14.537566 13.537566,17 10.5,17 7.4624339,17 5,14.537566 5,11.5 5.0063213,9.0453831 6.6384241,6.8920912 9,6.2226562 v -1.03125 C 6.0750745,5.8851036 4.0073839,8.4939476 4,11.5 4,15.089851 6.9101491,18 10.5,18 14.089851,18 17,15.089851 17,11.5 16.998939,8.4888379 14.929887,5.8726178 12,5.1777344 Z" />
+</svg>
