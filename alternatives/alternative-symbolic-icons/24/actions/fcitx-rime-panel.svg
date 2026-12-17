@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   version="1.1"
+   id="svg361"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="fcitx-rime-panel.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview363"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="33.375"
+     inkscape:cx="12"
+     inkscape:cy="12"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg361" />
+  <defs
+     id="defs358">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+         .ColorScheme-Text { color:#363636; }
+     </style>
+  </defs>
+  <rect
+     style="opacity:0.2;fill:currentColor"
+     id="rect1"
+     width="16"
+     height="16"
+     x="4"
+     y="4"
+     ry="2"
+     class="ColorScheme-Text" />
+  <path
+     id="rect584"
+     style="fill:currentColor;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     class="ColorScheme-Text"
+     d="m 11,6 v 6.982422 C 9.1890018,12.900822 8.2794807,12.375834 7.7382812,11.490234 7.1483819,10.525035 7,8.979198 7,7 H 6 C 6,9.020798 6.1016194,10.724967 6.8867188,12.009766 7.6133179,13.198664 8.9496021,13.883669 11,13.980469 V 17 H 6 v 1 h 11 v -1 h -5 v -3.019531 c 2.049998,-0.0968 3.387282,-0.781805 4.113281,-1.970703 C 16.89828,10.724967 17,9.020798 17,7 h -1 c 0,1.979198 -0.148282,3.525035 -0.738281,4.490234 -0.541,0.8856 -1.45072,1.410588 -3.261719,1.492188 V 6 Z" />
+</svg>
