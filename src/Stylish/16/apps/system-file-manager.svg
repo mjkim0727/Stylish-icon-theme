@@ -7,7 +7,7 @@
    viewBox="0 0 16 16"
    version="1.1"
    id="svg5"
-   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="system-file-manager.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -25,11 +25,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="49.5"
+     inkscape:zoom="34.8125"
      inkscape:cx="8"
-     inkscape:cy="8"
-     inkscape:window-width="1920"
-     inkscape:window-height="1004"
+     inkscape:cy="7.9856373"
+     inkscape:window-width="1440"
+     inkscape:window-height="833"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -38,7 +38,7 @@
      id="defs2">
     <linearGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient2698"
+       xlink:href="#linearGradient1606"
        id="linearGradient1091"
        x1="0"
        y1="0"
@@ -57,22 +57,38 @@
          offset="1"
          id="stop2696" />
     </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient1606">
+      <stop
+         style="stop-color:#eaebed;stop-opacity:1;"
+         offset="0"
+         id="stop1602" />
+      <stop
+         style="stop-color:#f9fafa;stop-opacity:1;"
+         offset="1"
+         id="stop1604" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2698"
+       id="linearGradient2"
+       x1="0"
+       y1="0"
+       x2="16"
+       y2="16"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <path
      id="path530"
      style="fill:url(#linearGradient1091);fill-opacity:1.0;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"
      d="M 6 0 C 1.4494094 0 0 1.469913 0 6 L 0 10 C 0 14.530087 1.4494094 16 6 16 L 10 16 C 14.550591 16 16 14.530086 16 10 L 16 6 C 16 1.469913 14.550591 0 10 0 L 6 0 z " />
-  <rect
-     style="opacity:0.6;fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
-     id="rect954"
-     width="5"
-     height="6"
-     x="3.0000005"
-     y="4"
-     ry="1" />
   <path
-     id="rect346"
-     style="fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
-     d="m 4,5.9999999 c -0.553999,0 -1,0.446002 -1,1 V 11 c 0,1.104569 0.895431,2 2,2 h 6 c 1.104569,0 2,-0.895431 2,-2 V 7.9999999 c 0,-1.104569 -0.895431,-2 -2,-2 z"
-     sodipodi:nodetypes="sssssssss" />
+     id="rect954"
+     style="opacity:1;fill:url(#linearGradient2);stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     d="M 4 4 C 3.446 4 3 4.446 3 5 L 3 6.9980469 L 3 7 L 3 9 L 3 11 C 3 12.104569 3.895431 13 5 13 L 11 13 C 12.104569 13 13 12.104569 13 11 L 13 8 C 13 6.895431 12.104569 6 11 6 L 8 6 L 8 5 C 8 4.446 7.554 4 7 4 L 4 4 z " />
+  <path
+     id="rect954-5"
+     style="opacity:0.6;fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     d="m 4.0000005,4 c -0.554,0 -1,0.446 -1,1 V 6.9980469 C 3.0005326,6.4445086 3.4463322,6 4.0000005,6 h 4 V 5 c 0,-0.554 -0.446,-1 -1,-1 z" />
 </svg>
