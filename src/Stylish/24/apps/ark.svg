@@ -7,7 +7,7 @@
    viewBox="0 0 24 24"
    version="1.1"
    id="svg5"
-   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="ark.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -25,11 +25,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="34.416667"
-     inkscape:cx="11.985472"
-     inkscape:cy="12"
-     inkscape:window-width="1920"
-     inkscape:window-height="1006"
+     inkscape:zoom="23.208333"
+     inkscape:cx="12"
+     inkscape:cy="11.978456"
+     inkscape:window-width="1440"
+     inkscape:window-height="833"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -39,7 +39,7 @@
      id="defs2">
     <linearGradient
        inkscape:collect="always"
-       xlink:href="#linearGradient2014"
+       xlink:href="#linearGradient1606"
        id="linearGradient3500"
        x1="2"
        y1="2"
@@ -47,16 +47,6 @@
        y2="28.666666"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.75,0,0,0.75,0.5,0.5)" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient2014"
-       id="linearGradient1954"
-       x1="4e-08"
-       y1="-2.0001962"
-       x2="20"
-       y2="17.999804"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="translate(2,4.0001961)" />
     <linearGradient
        inkscape:collect="always"
        id="linearGradient2014">
@@ -69,27 +59,43 @@
          offset="1"
          id="stop2012" />
     </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient1606">
+      <stop
+         style="stop-color:#eaebed;stop-opacity:1;"
+         offset="0"
+         id="stop1602" />
+      <stop
+         style="stop-color:#f9fafa;stop-opacity:1;"
+         offset="1"
+         id="stop1604" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2014"
+       id="linearGradient2"
+       x1="2"
+       y1="2"
+       x2="22"
+       y2="22"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <path
      id="path530"
      style="fill:url(#linearGradient3500);fill-opacity:1;stroke-width:0.750005;stroke-linecap:round;stroke-linejoin:round"
      d="M 10,2 C 3.174114,2 2,3.2048695 2,10 v 4 c 0,6.79513 1.174114,8 8,8 h 4 c 6.825886,0 8,-1.20487 8,-8 V 10 C 22,3.2048695 20.825886,2 14,2 Z"
      sodipodi:nodetypes="sssssssss" />
-  <rect
-     style="opacity:0.6;fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
-     id="rect954"
-     width="7"
-     height="6"
-     x="5.0000005"
-     y="6"
-     ry="1" />
   <path
      id="rect346"
-     style="fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
-     d="m 6,7.9999995 c -0.553999,0 -1,0.446002 -1,1 v 7.0003935 c 0,1.104569 0.895431,2 2,2 h 10 c 1.104569,0 2,-0.895431 2,-2 V 9.9999995 c 0,-1.104569 -0.895431,-2 -2,-2 z"
-     sodipodi:nodetypes="sssssssss" />
+     style="fill:url(#linearGradient2);stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     d="M 6 6 C 5.446 6 5 6.446 5 7 L 5 16 C 5 17.104569 5.895431 18 7 18 L 17 18 C 18.104569 18 19 17.104569 19 16 L 19 10 C 19 8.895431 18.104569 8 17 8 L 12 8 L 12 7 C 12 6.446 11.554 6 11 6 L 6 6 z " />
+  <path
+     id="rect954"
+     style="opacity:0.6;fill:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+     d="M 6 6 C 5.446 6 5 6.446 5 7 L 5 9 C 5.0004055 8.4463523 5.446253 8 6 8 L 12 8 L 12 7 C 12 6.446 11.554 6 11 6 L 6 6 z " />
   <path
      id="rect1246"
-     style="fill:url(#linearGradient1954);fill-opacity:1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+     style="fill:#ffffff;fill-opacity:1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
      d="m 5,12 v 1 h 1 v -1 z m 1,1 v 1 h 1 v -1 z m 1,0 H 8 V 12 H 7 Z m 1,0 v 1 h 1 v -1 z m 1,0 h 1 V 12 H 9 Z m 1,0 v 1 h 1 v -1 z m 1,0 h 1 v -1 h -1 z m 1,0 v 1 h 1 v -1 z m 1,0 h 1 v -1 h -1 z m 1,0 v 1 h 1 v -1 z m 1,0 h 1 v -1 h -1 z m 1,0 v 1 h 1 v -1 z m 1,0 h 1 v -1 h -1 z m 1,0 v 1 h 1 v -1 z" />
 </svg>
